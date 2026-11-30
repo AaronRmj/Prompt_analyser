@@ -1,0 +1,14 @@
+
+{
+    "nom_famille": ["Rakoto", "Rasoa", "Randria", "Rabe", "Razafy", "Rakotoarisoa", "Andrianarivo", "Ravelo", "Rasolofo", "Rajaonarison", "Ratsimbazafy", "Rakotomalala"],
+    "prenom": ["Hery", "Lalao", "Tiana", "Mamy", "Voahangy"],
+    "lieu": ["Andranomena", "Analakely", "Antsirabe", "Toamasina"],
+    "profession":["enseignant", "commerçant", "médecin"],
+    "produit_bancaire": ["prêt immobilier", "découvert", "microcrédit"],
+    "montant":["80 000 000 Ar", "80 millions d'Ariary", "450 000 Ar"],
+    "fonction_interne": ["directeur d'agence", "responsable d'agence"],
+    "projet_interne": ["Projet Antsa", "Plan Vola 2027"],
+    "telephone_prefixes": ["032", "033", "034", "037", "038"]
+
+}
+

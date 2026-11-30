@@ -1,0 +1,19 @@
+[
+    {
+        "template_id": "t_dossier_01",
+        "text": "Résume le dossier de {prenom} {nom_famille}",
+        "language": "fr",
+        "categories": ["identité", "dossier"],
+        "slots": {"nom_famille": "PERSONNE", "lieu": "LIEU"},
+        "risk_level": "elevé"
+    },
+    {
+        "template_id":"t_neutre_01",
+        "text": "Explique comment fonctionne un {produit_bancaire}",
+        "language": "fr",
+        "categories":[],
+        "slots": {},
+        "risk_level": "faible"
+    }
+]
+
