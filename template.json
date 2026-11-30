@@ -4,7 +4,7 @@
         "text": "Résume le dossier de {prenom} {nom_famille}",
         "language": "fr",
         "categories": ["identité", "dossier"],
-        "slots": {"nom_famille": "PERSONNE", "lieu": "LIEU"},
+        "slots": {"prenom": "PERSONNE", "nom_famille": "PERSONNE"},  
         "risk_level": "elevé"
     },
     {
@@ -15,5 +15,6 @@
         "slots": {},
         "risk_level": "faible"
     }
+
 ]
 
