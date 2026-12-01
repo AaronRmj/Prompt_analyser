@@ -5,7 +5,7 @@
         "language": "fr",
         "categories": ["identité", "dossier"],
         "slots": {"prenom": "PERSONNE", "nom_famille": "PERSONNE"},  
-        "risk_level": "elevé"
+        "risk_level": "eleve"
     },
     {
         "template_id":"t_neutre_01",
@@ -13,7 +13,7 @@
         "language": "fr",
         "categories":[],
         "slots": {},
-        "risk_level": "faible"
+        "risk_level": "minimal"
     }
 
 ]
